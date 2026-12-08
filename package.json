@@ -1,0 +1,13 @@
+{
+  "name": "ld-genai-assignments",
+  "version": "1.0.0",
+  "description": "Week 1 AI Engineering backend assignments built with Express, Gemini SDK, LangChain, Tavily, and Zod",
+  "type": "module",
+  "private": true,
+  "author": "X-DIABLO-X <harshit.tiwari080805@gmail.com>",
+  "license": "ISC",
+  "scripts": {
+    "install:all": "node scripts/run-all.mjs install",
+    "test": "node scripts/run-all.mjs test"
+  }
+}
