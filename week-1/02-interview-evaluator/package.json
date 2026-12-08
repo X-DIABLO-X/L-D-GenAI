@@ -1,0 +1,21 @@
+{
+  "name": "interview-evaluator",
+  "version": "1.0.0",
+  "description": "Week 1 Assignment 02 — AI Interview Feedback System using LangChain, Gemini, and Express",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "author": "X-DIABLO-X <harshit.tiwari080805@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.17",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.8"
+  }
+}
